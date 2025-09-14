@@ -1,0 +1,17 @@
+//Task 1: Initialize
+let greetings = Array (7).fill("Hello"); // Creates an array with 7 "Hello" strings
+console.log(greetings);
+// Output: ["Hello", "Hello", "Hello", "Hello", "Hello", "Hello", "Hello"]
+
+//Task 2: Update the Array
+greetings.fill("Hi", 0, 3); // Updates the first three elements to "Hi"
+console.log(greetings);
+// Output: ["Hi", "Hi", "Hi", "Hello", "Hello", "Hello", "Hello"]
+
+//Task 3: Populate the Array with a for loop
+let numbers = Array(5); // Creates an empty array of length 5
+for (let i = 0; i < numbers.length; i++) {
+    numbers[i] = i +* 10; // Populates the array with multiples of 10
+}
+console.log(numbers);
+// Output: [10, 20, 30, 40, 50] 
